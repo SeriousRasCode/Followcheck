@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {html{color-scheme:dark;}body{@apply m-0 bg-zinc-950 text-zinc-100 antialiased;}button,a,input,select,summary{@apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime-300;}button:disabled{@apply cursor-not-allowed opacity-40;}}
+@layer components {.panel{@apply rounded-xl border border-zinc-800 bg-zinc-900/40;}.primary{@apply rounded-lg bg-lime-300 px-5 py-2.5 text-sm font-semibold text-zinc-950 hover:bg-lime-200;}.secondary{@apply rounded-lg border border-zinc-700 px-3 py-2 text-xs font-medium text-zinc-200 hover:border-zinc-400;}.field{@apply rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2 text-sm text-zinc-100 placeholder:text-zinc-500;}}
